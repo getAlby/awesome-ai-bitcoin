@@ -11,6 +11,7 @@ Any comments, suggestions? [Let us know](https://github.com/getAlby/awesome-ai-b
 ## MCP Servers
 - [Alby MCP](https://github.com/getAlby/mcp) - Connect a bitcoin lightning wallet to your AI Agent using Nostr Wallet Connect
 - [Bitrefill MCP](https://www.bitrefill.com/) - Search and buy gift cards with your AI agent
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed hosted Streamable HTTP MCP (`https://imbawallet.com/mcp/docs` keyless + `/mcp/spend` Ed25519 prepaid) funded with BTC, USDT (TRC-20/TON), or TON for virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and BTC/ETH/TRON KYT screening with zero crypto-withdrawal endpoints
 - [f418.me MCP Server](https://github.com/f418me/f418me-mcp-server) - Send SMS messages, paid with bitcoin
 - [ZBD MCP Server](https://github.com/zbdpay/zbd-payments-typescript-sdk/tree/main/packages/mcp-server) - Connect your ZBD wallet to an AI agent
 
