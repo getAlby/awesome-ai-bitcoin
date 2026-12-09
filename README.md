@@ -21,6 +21,7 @@ Any comments, suggestions? [Let us know](https://github.com/getAlby/awesome-ai-b
 - [Lightning Faucet Pay Per Use APIs](https://lightningfaucet.com/api/l402/) - Perfect for testing AI agent payments or building micropayment-powered applications.
 - [Satring](https://satring.com/) - Searchable L402 API service directory for discovering and listing Lightning-paywalled APIs
 - [Loop Gateway](https://api.loopxxi.com/llms.txt) - OpenAI-compatible inference for 400+ models, paid per request over L402 (from 1 sat) or with prepaid Lightning credit
+- [Bitrovas](https://www.bitrovas.ch) - Bitcoin-only pay-per-call checks and tools for agents (PSBT check, address poisoning check, UTXO plan, OpenTimestamps, format check), L402 API and MCP server.
 
 ## AI + Bitcoin Services
 - [FreePilot](https://freepilot.albylabs.com/) - Stream payments to a bot that tackles your github issues and submits pull requests
