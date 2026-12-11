@@ -12,6 +12,7 @@ Any comments, suggestions? [Let us know](https://github.com/getAlby/awesome-ai-b
 - [Alby MCP](https://github.com/getAlby/mcp) - Connect a bitcoin lightning wallet to your AI Agent using Nostr Wallet Connect
 - [Bitrefill MCP](https://www.bitrefill.com/) - Search and buy gift cards with your AI agent
 - [f418.me MCP Server](https://github.com/f418me/f418me-mcp-server) - Send SMS messages, paid with bitcoin
+- [Loop MCP](https://mcp.loopxxi.com/) - Check Bitcoin prices and transaction fees. The server has a free price sample and lists L402 tools at 10 to 25 sats per call.
 - [ZBD MCP Server](https://github.com/zbdpay/zbd-payments-typescript-sdk/tree/main/packages/mcp-server) - Connect your ZBD wallet to an AI agent
 
 ## Developer Tools & Libraries
@@ -20,7 +21,7 @@ Any comments, suggestions? [Let us know](https://github.com/getAlby/awesome-ai-b
 ## L402 APIs
 - [Lightning Faucet Pay Per Use APIs](https://lightningfaucet.com/api/l402/) - Perfect for testing AI agent payments or building micropayment-powered applications.
 - [Satring](https://satring.com/) - Searchable L402 API service directory for discovering and listing Lightning-paywalled APIs
-- [Loop Gateway](https://api.loopxxi.com/llms.txt) - OpenAI-compatible inference for 400+ models, paid per request over L402 (from 1 sat) or with prepaid Lightning credit
+- [Loop Gateway](https://api.loopxxi.com/llms.txt) - OpenAI-compatible inference for existing credit holders. New Lightning purchases are paused.
 
 ## AI + Bitcoin Services
 - [FreePilot](https://freepilot.albylabs.com/) - Stream payments to a bot that tackles your github issues and submits pull requests
