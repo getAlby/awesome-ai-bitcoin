@@ -12,6 +12,7 @@ Any comments, suggestions? [Let us know](https://github.com/getAlby/awesome-ai-b
 - [Alby MCP](https://github.com/getAlby/mcp) - Connect a bitcoin lightning wallet to your AI Agent using Nostr Wallet Connect
 - [Bitrefill MCP](https://www.bitrefill.com/) - Search and buy gift cards with your AI agent
 - [f418.me MCP Server](https://github.com/f418me/f418me-mcp-server) - Send SMS messages, paid with bitcoin
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Hosted keyless MCP server delivering live crypto news ranked by market impact, topic pages, daily AI digest, and trading Signals
 - [ZBD MCP Server](https://github.com/zbdpay/zbd-payments-typescript-sdk/tree/main/packages/mcp-server) - Connect your ZBD wallet to an AI agent
 
 ## Developer Tools & Libraries
